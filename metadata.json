@@ -1,0 +1,6 @@
+{
+  "name": "ICPC Debugging Class Poster Studio",
+  "description": "استودیوی طراحی و تولید پوستر کلاس رفع اشکال مسابقه ICPC با قابلیت ویرایش متن فارسی، ترکیب عکس‌های واقعی کارگاه، خروجی باکیفیت و تولید تصویر با Gemini 3 Pro Image.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

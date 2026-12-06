@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Vazirmatn", system-ui, -apple-system, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+  }
+
+  .font-mono-code {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars for studio panels */
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.14);
+  border-radius: 9999px;
+}
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.24);
+}
+
+/* Premium workspace shell */
+.studio-app {
+  background:
+    radial-gradient(ellipse at 12% 4%, rgba(191, 219, 254, 0.30), transparent 30%),
+    radial-gradient(ellipse at 90% 16%, rgba(226, 232, 240, 0.62), transparent 34%),
+    linear-gradient(180deg, #f7f9fc 0%, #eef2f7 55%, #f4f6fa 100%);
+}
+
+.studio-topbar {
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.045);
+}
+
+.brand-mark {
+  isolation: isolate;
+}
+
+.canvas-stage {
+  position: relative;
+  min-height: 520px;
+  align-items: flex-start;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.canvas-stage-grid {
+  background-color: #eef2f8;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.16) 1px, transparent 1px),
+    radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.92), transparent 58%);
+  background-size: 24px 24px, 24px 24px, auto;
+}
+
+.canvas-stage-light {
+  background: linear-gradient(145deg, #f8fafc 0%, #e7edf5 100%);
+}
+
+.canvas-stage-dark {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(51, 65, 85, 0.76), transparent 68%),
+    #111827;
+}
+
+.canvas-stage > * {
+  max-width: 100%;
+}
+
+@media (max-width: 640px) {
+  .canvas-stage {
+    min-height: 340px;
+    padding: 14px;
+    border-radius: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
